@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Criterion Channel Enhancer",
+  "version": "0.2.0",
+  "description": "Adds supplemental links and information to the Criterion Channel website.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.themoviedb.org/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Criterion Channel Enhancer Settings"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.criterionchannel.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
